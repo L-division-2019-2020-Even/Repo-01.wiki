@@ -28,6 +28,7 @@ Sl.no|Observations from survey|Requirements
 5|Supply of power|Through batteries|
 
 **1.3 identifying Client’s Objective**
+
 Sl.no|Objectives
 -----|----------
 1|Device must be user friendly.|
