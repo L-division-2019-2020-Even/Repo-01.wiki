@@ -55,4 +55,5 @@ Sl.no|constraints
 4|Device should be made of non-toxic materials.|
 5|Device should work for minimum 3 hrs continuously.|
 
-**Problem definition version 1.2: **Design a device which is user friendly, easily operable in any environment and can used as a decorative that creatively lights up the place and create attractions, mostly for kids. It could preferably be a cartoon character. It should have lights which are not harmful to eyes. Also, the device should weigh less, occupy maximum of 1 sq. ft. and work for at least 3 hours. Most importantly it should be made of non-toxic materials.
+
+**Problem definition version 1.2:** Design a device which is user friendly, easily operable in any environment and can used as a decorative that creatively lights up the place and create attractions, mostly for kids. It could preferably be a cartoon character. It should have lights which are not harmful to eyes. Also, the device should weigh less, occupy maximum of 1 sq. ft. and work for at least 3 hours. Most importantly it should be made of non-toxic materials.
