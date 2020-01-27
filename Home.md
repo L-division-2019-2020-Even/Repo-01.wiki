@@ -17,3 +17,13 @@ Sl.no|Questions|Answers|Objective/Function/Constraint
 11|should the machine be user friendly?|Yes|objective|
 12|what is the space available for the device?|The space availability is 1*1 sq. ft.|constraint|
 
+**1.2 BASIC SURVEY AND REQUIREMENTS**
+
+Sl.no|Observations from survey|Requirements
+-----|------------------------|------------
+1|Weight of the machine	|It should be easily transportable. Thus, it should weigh less.|
+2|Motors |Different kind of motors which can run the device smoothly.|
+3| Use of the Device|As a room decorative that mostly attracts kids.| 
+4|Materials to be used|Materials used for building robot must be of light weight, user friendly and the lights used must not be harmful|
+5|Supply of power|Through batteries|
+
