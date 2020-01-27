@@ -102,8 +102,12 @@ Arduino is an open-source platform used for building electronics projects. Ardui
 *  https://randomnerdtutorials.com/19-awesome-robots-you-can-build-with-an-arduino/
 * https://en.wikipedia.org/wiki/Decorative_arts
 * http://decorativedesign.net/references.html
-* 
-
+* https://www.youtube.com/watch?v=cqjH4EG6Vjs&feature=youtu.be
+*https://learn.sparkfun.com/tutorials/what-is-an-arduino/all
+*https://electricalpoint.net/
+*https://www.bestofelectricals.com/
+*https://www.pepperfry.com/lamps-lighting.html
+*https://www.lighting.philips.co.in/consumer/choose-a-fixture
 
 
   
