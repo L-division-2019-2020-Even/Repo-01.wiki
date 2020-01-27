@@ -36,13 +36,13 @@ Sl.no|Objectives
 2|Device must be easily operable.|
 3|Device must be automatic until modes are changed manually.|
 4|Lights used must not be harmful.|
-5|Device should be built in minimum budget.|
-6|Device should be operable in any kind of environment.|
-7|It should stand stably without any external support.|
-8|It should be used as a toy and decortive.|
+5|Device should be operable in any kind of environment.|
+6|It should stand stably without any external support.|
+7|It should be used as a toy and decortive.|
 
 
-**Problem definition version 1:**  Design a device which is user friendly, easily operable in any environment and can used as a decorative that creatively lights up the place and create attractions, mostly for kids. It could preferably be a cartoon character. It should have lights which are not harmful to eyes.It should be used as a toy and decortive.
+**Problem definition version 1:**  Design a device which is user friendly, easily operable in any environment and can used as a decorative that creatively lights up the place and create attractions, mostly for kids.It should be used as a toy and decortive. It could preferably be a cartoon character. It should have lights which are not harmful to eyes and should stand stably without any external support.
+
 
 **1.4 Identify constraints**
 
@@ -57,7 +57,7 @@ Sl.no|Constraints
 5|Device should work for minimum 3 hrs continuously.|
 
 
-**Problem definition version 1.2:** Design a device which is user friendly, easily operable in any environment and can used as a decorative that creatively lights up the place and create attractions, mostly for kids.It should be used as a toy and decortive .It could preferably be a cartoon character. It should have lights which are not harmful to eyes. Also, the device should weigh from 1.2 to 1.8kg and budget should not exceed 3000  , occupy maximum of 0.5 sq. ft, and work for at least 3 hours. Most importantly it should be made of non-toxic materials.
+**Problem definition version 1.2:** Design a device which is user friendly, easily operable in any environment and can used as a decorative that creatively lights up the place and create attractions, mostly for kids.It should be used as a toy and decortive .It could preferably be a cartoon character. It should have lights which are not harmful to eyes and should stand stably without any external support. Also, the device should weigh from 1.2 to 1.8kg and budget should not exceed 3000 , occupy maximum of 0.5 sq. ft, and work for at least 3 hours. Most importantly it should be made of non-toxic materials.
 
 **1.5 Establish functions**
 
@@ -72,7 +72,7 @@ Sl.no|Fuctions
 
 
 
-**Problem definition version 1.3:** Design a device which is user friendly, easily operable in any environment and can used as a decorative that creatively lights up the place and create attractions, mostly for kids.It should be used as a toy and decortive. It could preferably be a cartoon character. It should have lights which are not harmful to eyes. Also, the device should weigh from 1.2 to 1.8kg and budget should not exceed 3000, occupy maximum of 0.5 sq. ft. and work for at least 3 hours. Most importantly it should be made of non-toxic materials. The device should exhibit movements in the body parts, variations in light and play sounds/music. It must be stable on ground
+**Problem definition version 1.3:** Design a device which is user friendly, easily operable in any environment and can used as a decorative that creatively lights up the place and create attractions, mostly for kids.It should be used as a toy and decortive. It could preferably be a cartoon character. It should have lights which are not harmful to eyes and should stand stably without any external support. Also, the device should weigh from 1.2 to 1.8kg and budget should not exceed 3000, occupy maximum of 0.5 sq. ft. and work for at least 3 hours. Most importantly it should be made of non-toxic materials. The device should exhibit movements in the body parts, variations in light and play sounds/music. It must be stable on ground
 
 
 
