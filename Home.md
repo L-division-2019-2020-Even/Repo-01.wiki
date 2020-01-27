@@ -1,6 +1,6 @@
 
 # **PROBLEM DEFINITION**
-Need statement:Customer survey report of the company shows that people get more attracted towards decoratives that have intricate moving mechanisms and displays different patterns of light and colour.
+**Need statement:**Customer survey report of the company shows that people get more attracted towards decoratives that have intricate moving mechanisms and displays different patterns of light and colour.
 
 Sl.no|Questions|Answers|Objective/Function/Constraint
 -----|---------|-------|-----------------------------
@@ -29,6 +29,8 @@ Sl.no|Observations from survey|Requirements
 
 **1.3 Identifying Client’s Objective**
 
+Step1: Prepare the list of design objectives
+
 Sl.no|Objectives
 -----|----------
 1|Device must be user friendly.|
@@ -40,3 +42,17 @@ Sl.no|Objectives
 7|It should stand stably without any external support.|
 
 **Problem definition version 1:**  Design a device which is user friendly, easily operable in any environment and can used as a decorative that creatively lights up the place and create attractions, mostly for kids. It could preferably be a cartoon character. It should have lights which are not harmful to eyes.
+
+**1.4 Identify constraints**
+
+Step 1: Prepare a list of design constraints
+
+Sl.no|constraints
+-----|-----------
+1|Device should weigh less.|
+2|Budget limit must be minimum.|
+3|Size must not occupy area more than 1*1 sq. ft.|
+4|Device should be made of non-toxic materials.|
+5|Device should work for minimum 3 hrs continuously.|
+
+**Problem definition version 1.2: **Design a device which is user friendly, easily operable in any environment and can used as a decorative that creatively lights up the place and create attractions, mostly for kids. It could preferably be a cartoon character. It should have lights which are not harmful to eyes. Also, the device should weigh less, occupy maximum of 1 sq. ft. and work for at least 3 hours. Most importantly it should be made of non-toxic materials.
