@@ -11,15 +11,51 @@ Jayanthi electronics is into the business of producing indoor decoratives. Custo
   
 **Sources searched:-**
 
-	www.instructables.com
+* www.instructables.com
 
-	mechatronics.com 
+* www.mechatronics.com 
 
-	engineersgarage.com
+* www.engineersgarage.com
 
-	forums.adafruit.com 
+* www.forums.adafruit.com 
 
-	forum.arduino.cc
+* www.forum.arduino.cc
 
-	YouTube
+* https://youtu.be/5oRir4dck_w
+        
+* https://youtu.be/dj7j6C3loBI
 
+* https://science.howstuffworks.com/environmental/energy/circuit1.htm
+
+* https://www.quora.com/
+
+* https://www.allaboutcircuits.com/textbook/direct-current/chpt-1/electric-circuits/
+
+* https://www.electronicsweekly.com/
+
+* https://randomnerdtutorials.com/19-awesome-robots-you-can-build-with-an-arduino/
+
+* https://www.instructables.com/id/The-Introvert-Light/
+
+* https://www.instructables.com/id/Halloween-LED-Light-Skeleton-Grave-Decor-Work-in-P/
+
+* https://youtu.be/x0Z-gys-nlY
+
+* https://youtu.be/I6ldCoL4Wow
+
+
+
+**Possible solutions**
+
+
+
+
+   
+
+**Components used**
+
+Table 1 Information Collected by various sources
+
+Sl.no|Components|Mechaism|Links
+-----|----------|--------|-----
+   
