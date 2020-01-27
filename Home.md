@@ -27,7 +27,7 @@ Sl.no|Observations from survey|Requirements
 4|Materials to be used|Materials used for building robot must be of light weight, user friendly and the lights used must not be harmful|
 5|Supply of power|Through batteries|
 
-**1.3 identifying Client’s Objective**
+**1.3 Identifying Client’s Objective**
 
 Sl.no|Objectives
 -----|----------
@@ -38,3 +38,5 @@ Sl.no|Objectives
 5|Device should be built in minimum budget.|
 6|Device should be operable in any kind of environment.|
 7|It should stand stably without any external support.|
+
+**Problem definition version 1:**  Design a device which is user friendly, easily operable in any environment and can used as a decorative that creatively lights up the place and create attractions, mostly for kids. It could preferably be a cartoon character. It should have lights which are not harmful to eyes.
