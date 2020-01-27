@@ -14,7 +14,7 @@ Sl.no|Questions|Answers|Objective/Function/Constraint
 9|What is the basic function of the device?|There should be movement of some parts and it should be some sort of decorative material (light variations)|function|
 10|What extra features do you expect in the device?|It should make some noise or talk some words according to the modes given.|function|
 11|should the machine be user friendly?|Yes|objective|
-12|what is the space available for the device?|The space availability is 1*1 sq. ft.|constraint|
+12|what is the space available for the device?|The space availability is 0.5 sq. ft.|constraint|
 
 **1.2 BASIC SURVEY AND REQUIREMENTS**
 
