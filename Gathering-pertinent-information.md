@@ -25,7 +25,7 @@ Jayanthi electronics is into the business of producing indoor decoratives. Custo
         
 * https://youtu.be/dj7j6C3loBI
 
-* https://science.howstuffworks.com/environmental/energy/circuit1.htm
+* https://science.howstuffworks.com/environmental/energy/circuit1.html
 
 * https://www.quora.com/
 
@@ -94,7 +94,18 @@ Arduino is an open-source platform used for building electronics projects. Ardui
 
 
 
+**Reference links:**
 
+* https://science.howstuffworks.com/environmental/energy/circuit1.html
+* https://www.quora.com/
+*  https://www.allaboutcircuits.com/textbook/direct-current/chpt-1/electric-circuits/
+* https://www.electronicsweekly.com/
+* https://www.pinterest.com/samanthagold03/home-decoration-references/
+* www.te.com/usa-en/products/sensors.html
+*  https://randomnerdtutorials.com/19-awesome-robots-you-can-build-with-an-arduino/
+* https://en.wikipedia.org/wiki/Decorative_arts
+* http://decorativedesign.net/references.html
+* 
 
 
 
