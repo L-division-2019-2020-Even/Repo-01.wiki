@@ -31,7 +31,7 @@ Sl.no|Observations from survey|Requirements
 
 Step1: Prepare the list of design objectives
 
-**Sl.no|Objectives**
+Sl.no|Objectives
 -----|----------
 1|Device must be user friendly.|
 2|Device must be easily operable.|
@@ -47,7 +47,7 @@ Step1: Prepare the list of design objectives
 
 Step 1: Prepare a list of design constraints
 
-**Sl.no|Constraints**
+Sl.no|Constraints
 -----|-----------
 1|Device should weigh less.|
 2|Budget limit must be minimum.|
