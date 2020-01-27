@@ -1,5 +1,5 @@
 
-**Need statement:** Customer survey report of the company shows that people get more attracted towards decoratives that have intricate moving mechanisms and displays different patterns of light and colour.
+**Need statement:** Jayanthi electronics is into the business of producing indoor decoratives.  Customer survey report of the company shows that people get more attracted towards decoratives that have intricate moving mechanisms and displays different patterns of light and colour.
 
 Sl.no|Questions|Answers|Objective/Function/Constraint
 -----|---------|-------|-----------------------------
