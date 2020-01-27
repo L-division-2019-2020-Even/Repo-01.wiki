@@ -1,6 +1,6 @@
 
 # **PROBLEM DEFINITION**
-**Need statement:**Customer survey report of the company shows that people get more attracted towards decoratives that have intricate moving mechanisms and displays different patterns of light and colour.
+**Need statement:** Customer survey report of the company shows that people get more attracted towards decoratives that have intricate moving mechanisms and displays different patterns of light and colour.
 
 Sl.no|Questions|Answers|Objective/Function/Constraint
 -----|---------|-------|-----------------------------
@@ -13,7 +13,6 @@ Sl.no|Questions|Answers|Objective/Function/Constraint
 7|should it run on electricity?|Yes|objective|
 8|Plugged in power supply or batteries?	|Batteries|objective|
 9|What is the basic function of the device?|There should be movement of some parts and it should be some sort of decorative material (light variations)|function|
-
 10|What extra features do you expect in the device?|It should make some noise or talk some words according to the modes given.|function|
 11|should the machine be user friendly?|Yes|objective|
 12|what is the space available for the device?|The space availability is 1*1 sq. ft.|constraint|
@@ -63,7 +62,7 @@ Step 1: Prepare a list of design constraints
 
 Step 1: Prepare the list of design function
 
-**Sl.no|Fuctions**
+Sl.no|Fuctions
 -----|--------
 1|The device should make movements in the body parts.|
 2|It should show variations in display of lights.|
