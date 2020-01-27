@@ -13,6 +13,7 @@ Sl.no|Questions|Answers|Objective/Function/Constraint
 7|should it run on electricity?|Yes|objective|
 8|Plugged in power supply or batteries?	|Batteries|objective|
 9|What is the basic function of the device?|There should be movement of some parts and it should be some sort of decorative material (light variations)|function|
+
 10|What extra features do you expect in the device?|It should make some noise or talk some words according to the modes given.|function|
 11|should the machine be user friendly?|Yes|objective|
 12|what is the space available for the device?|The space availability is 1*1 sq. ft.|constraint|
@@ -31,7 +32,7 @@ Sl.no|Observations from survey|Requirements
 
 Step1: Prepare the list of design objectives
 
-Sl.no|Objectives
+**Sl.no|Objectives**
 -----|----------
 1|Device must be user friendly.|
 2|Device must be easily operable.|
@@ -47,7 +48,7 @@ Sl.no|Objectives
 
 Step 1: Prepare a list of design constraints
 
-Sl.no|constraints
+**Sl.no|Constraints**
 -----|-----------
 1|Device should weigh less.|
 2|Budget limit must be minimum.|
@@ -57,3 +58,21 @@ Sl.no|constraints
 
 
 **Problem definition version 1.2:** Design a device which is user friendly, easily operable in any environment and can used as a decorative that creatively lights up the place and create attractions, mostly for kids. It could preferably be a cartoon character. It should have lights which are not harmful to eyes. Also, the device should weigh less, occupy maximum of 1 sq. ft. and work for at least 3 hours. Most importantly it should be made of non-toxic materials.
+
+**1.5 Establish functions**
+
+Step 1: Prepare the list of design function
+
+**Sl.no|Fuctions**
+-----|--------
+1|The device should make movements in the body parts.|
+2|It should show variations in display of lights.|
+3|Play sounds/music.|
+4|Accept the modes input (through user interface) and react accordingly.|
+
+
+
+**Problem definition version 1.3:** Design a device which is user friendly, easily operable in any environment and can used as a decorative that creatively lights up the place and create attractions, mostly for kids. It could preferably be a cartoon character. It should have lights which are not harmful to eyes. Also, the device should weigh less, occupy maximum of 1 sq. ft. and work for at least 3 hours. Most importantly it should be made of non-toxic materials. The device should exhibit movements in the body parts, variations in light and play sounds/music. It must be stable on ground
+
+
+
