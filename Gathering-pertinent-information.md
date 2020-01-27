@@ -59,13 +59,9 @@ Table 1 Information Collected by various sources
 Sl.no|Components|Mechaism|Links
 -----|----------|--------|-----
  1|Aurdino|Microcontroller based on ATMega328|https://www.youtube.com/watch?v=IcEb--n0Vhk|
-
  2|Servo motors|PWM(pulse width modulation)|https://www.youtube.com/watch?v=hg3TIFIxWCo|
-
  3|sensors|Energy conversion|https://www.te.com/usa-en/products/sensors.html|
-
  4|LED,s|Electroluminesence|https://www.youtube.com/watch?v=tPFI2_PdCYA&feature=youtu.be|
-
  5|Battery|Electrochemical reactions|https://www.youtube.com/watch?v=3XetPlIB8fI&feature=youtu.be|
 
 
