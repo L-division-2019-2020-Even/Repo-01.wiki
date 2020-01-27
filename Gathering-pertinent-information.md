@@ -50,7 +50,14 @@ Jayanthi electronics is into the business of producing indoor decoratives. Custo
 
 
 1.https://youtu.be/x0Z-gys-nlY
+
 This mini electrical robot has a very attractive appearance and also it can be used as a toy for kids.In this robot when we touch the head through the hand,the robot will change the sound.once robot makes the sound,the eye will emit the light.Hand and foot joints and head are free to rotate,fun and attractive.
+
+
+2.https://www.youtube.com/watch?v=2hfooJeaGLY&feature=youtu.be
+
+
+This electrical robot is  remote controlled.The movement of it's parts are controlled by remote by giving the modes as per the user's desire.The body parts of this robot are free to rotate.Hence the aurdino is used in this humanoid robot for the movement of the body parts.
 
    
 
