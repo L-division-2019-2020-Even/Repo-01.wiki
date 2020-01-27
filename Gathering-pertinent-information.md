@@ -66,19 +66,19 @@ Sl.no|Components|Mechaism|Links
 
 **Observations:**
 
-**DC MOTOR**
+**DC MOTOR:**
 A direct current or DC motor, converts electrical energy into mechanical energy.The DC motor achieves this by producing a continuous angular rotation that can be used to rotate pumps, fans, compressors, wheels, etc. As well as conventional rotary DC motors, linear motors are also available which are capable of producing a continuous liner movement. 
 
-**SERVO MOTOR**
+**SERVO MOTOR:**
 Servo motors are part of a closed-loop system and are comprised of several parts namely a control circuit, servo motor, shaft, potentiometer, drive gears, amplifier and either an encoder or resolver. The output shaft of this motor can be moved to a particular angle, position and velocity that a regular motor does not have.
 
-**LED**
+**LED:**
 A light-emitting diode is a semiconductor device that emits visible light when an electrical current passes through it. It is essentially the opposite of a photovoltaic cell. The first reason is the fact that LED last up to 10 times longer than incandescent or fluorescent lamps. ... LED lighting strips are highly customizable, making them perfect for decorating purposes.
 
-**BATTERY**
+**BATTERY:**
 The main benefit of batteries is that they increase convenience for users since they enable portability of devices. Most batteries do not need to be connected to an external electrical system, and this is a practical advantage in specific cases such as in cars, aircraft and many other portable devices that require power. Another major advantage is that batteries are easy to replace once they go beyond their useful lifespan.
 
-**Arduino**
+**Arduino:**
 Arduino is an open-source platform used for building electronics projects. Arduino consists of both a physical programmable circuit board and a piece of software, or IDE that runs on your computer, used to write and upload computer code to the physical board.
 
 
