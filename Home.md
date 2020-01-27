@@ -27,3 +27,13 @@ Sl.no|Observations from survey|Requirements
 4|Materials to be used|Materials used for building robot must be of light weight, user friendly and the lights used must not be harmful|
 5|Supply of power|Through batteries|
 
+**1.3 identifying Client’s Objective**
+Sl.no|Objectives
+-----|----------
+1|Device must be user friendly.|
+2|Device must be easily operable.|
+3|Device must be automatic until modes are changed manually.|
+4|Lights used must not be harmful.|
+5|Device should be built in minimum budget.|
+6|Device should be operable in any kind of environment.|
+7|It should stand stably without any external support.|
