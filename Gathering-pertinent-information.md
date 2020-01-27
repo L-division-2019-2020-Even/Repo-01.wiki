@@ -57,10 +57,7 @@ This mini electrical robot has a very attractive appearance and also it can be u
 2.https://www.youtube.com/watch?v=2hfooJeaGLY&feature=youtu.be
 
 
-This electrical robot is  remote controlled.The movement of it's parts are controlled by remote by giving the modes as per the user's desire.The body parts of this robot are free to rotate.Hence the aurdino is used in this humanoid robot for the movement of the body parts.
-
-   
-
+This electrical robot is  remote controlled.The movement of it's parts are controlled by remote by giving the modes as per the user's desire.The body parts of this robot are free to rotate.Hence This is the humanoid aurdino robot.
 **Components used**
 
 
