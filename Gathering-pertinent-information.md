@@ -8,7 +8,7 @@ The growing trend of automation and the ‘smart city’ and ‘smart home’ in
 **Need statement:-**
 
 Jayanthi electronics is into the business of producing indoor decoratives. Customer survey report of the company shows that people get more attracted towards decoratives that have intricate moving mechanisms and displays different patterns of light and colour.
-
+  
 **Sources searched:-**
 
 	instructables.com
