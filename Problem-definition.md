@@ -39,10 +39,10 @@ Sl.no|Objectives
 5|Device should be built in minimum budget.|
 6|Device should be operable in any kind of environment.|
 7|It should stand stably without any external support.|
-8|It should be able to be used as a toy and decortive.|
+8|It should be used as a toy and decortive.|
 
 
-**Problem definition version 1:**  Design a device which is user friendly, easily operable in any environment and can used as a decorative that creatively lights up the place and create attractions, mostly for kids. It could preferably be a cartoon character. It should have lights which are not harmful to eyes.It should be able to be used as a toy and decortive.
+**Problem definition version 1:**  Design a device which is user friendly, easily operable in any environment and can used as a decorative that creatively lights up the place and create attractions, mostly for kids. It could preferably be a cartoon character. It should have lights which are not harmful to eyes.It should be used as a toy and decortive.
 
 **1.4 Identify constraints**
 
@@ -50,14 +50,14 @@ Step 1: Prepare a list of design constraints
 
 Sl.no|Constraints
 -----|-----------
-1|Device should weigh upto 2.6 pounds.|
-2|Budget limit must be 3000.|
+1|Device should weigh from 1.2 to 1.8kg.|
+2|Budget should not exceed 3000.|
 3|Size must not occupy area more than 0.5 sq. ft.|
 4|Device should be made of non-toxic materials.|
 5|Device should work for minimum 3 hrs continuously.|
 
 
-**Problem definition version 1.2:** Design a device which is user friendly, easily operable in any environment and can used as a decorative that creatively lights up the place and create attractions, mostly for kids.It should be able to be used as a toy and decortive .It could preferably be a cartoon character. It should have lights which are not harmful to eyes. Also, the device should weigh upto 2.6 pounds, occupy maximum of 0.5 sq. ft, and work for at least 3 hours. Most importantly it should be made of non-toxic materials.
+**Problem definition version 1.2:** Design a device which is user friendly, easily operable in any environment and can used as a decorative that creatively lights up the place and create attractions, mostly for kids.It should be used as a toy and decortive .It could preferably be a cartoon character. It should have lights which are not harmful to eyes. Also, the device should weigh from 1.2 to 1.8kg and budget should not exceed 3000  , occupy maximum of 0.5 sq. ft, and work for at least 3 hours. Most importantly it should be made of non-toxic materials.
 
 **1.5 Establish functions**
 
@@ -72,7 +72,7 @@ Sl.no|Fuctions
 
 
 
-**Problem definition version 1.3:** Design a device which is user friendly, easily operable in any environment and can used as a decorative that creatively lights up the place and create attractions, mostly for kids.It should be able to be used as a toy and decortive. It could preferably be a cartoon character. It should have lights which are not harmful to eyes. Also, the device should weigh upto 2.6 pounds, occupy maximum of 0.5 sq. ft. and work for at least 3 hours. Most importantly it should be made of non-toxic materials. The device should exhibit movements in the body parts, variations in light and play sounds/music. It must be stable on ground
+**Problem definition version 1.3:** Design a device which is user friendly, easily operable in any environment and can used as a decorative that creatively lights up the place and create attractions, mostly for kids.It should be used as a toy and decortive. It could preferably be a cartoon character. It should have lights which are not harmful to eyes. Also, the device should weigh from 1.2 to 1.8kg and budget should not exceed 3000, occupy maximum of 0.5 sq. ft. and work for at least 3 hours. Most importantly it should be made of non-toxic materials. The device should exhibit movements in the body parts, variations in light and play sounds/music. It must be stable on ground
 
 
 
