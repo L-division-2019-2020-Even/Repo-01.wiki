@@ -11,16 +11,6 @@ Jayanthi electronics is into the business of producing indoor decoratives. Custo
   
 **Sources searched:-**
 
-* www.instructables.com
-
-* www.mechatronics.com 
-
-* www.engineersgarage.com
-
-* www.forums.adafruit.com 
-
-* www.forum.arduino.cc
-
 * https://youtu.be/5oRir4dck_w
         
 * https://youtu.be/dj7j6C3loBI
@@ -57,9 +47,15 @@ This mini electrical robot has a very attractive appearance and also it can be u
 2.https://www.youtube.com/watch?v=2hfooJeaGLY&feature=youtu.be
 
 
-This electrical robot is  remote controlled.The movement of it's parts are controlled by remote by giving the modes as per the user's desire.The body parts of this robot are free to rotate.Hence This is the humanoid aurdino robot.
-**Components used**
+This electrical robot is  remote controlled.The movement of it's parts are controlled by remote by giving the modes as per the user's desire.The body parts of this robot are free to rotate.Hence This is the humanoid aurdino robot which can be used as the toy for kids and also some sort of electrical decorative piece in some offices which attracts the people.
 
+
+3. https://www.youtube.com/watch?v=cqjH4EG6Vjs&feature=youtu.be
+
+This is a mini iron man robot which is very attractive by it's structure as ,now the hottest movie ,iron man is one of the most important character in the avengers league  and one of the kids favourite characters.Iron's man mask can be opened or closed ,it's starck's face after opening,so interesting.It's is also a good decorative device as the robot's flashing lights,vibrant colors and happy dancing moves is very stunning and artistic as show piece.Just press the button to activate the toy robot and enjoy the multiple attractive ,ravishing functions.
+
+
+**Components used**
 
 
 Table 1 Information Collected by various sources
